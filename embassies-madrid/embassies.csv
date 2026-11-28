@@ -1,0 +1,113 @@
+iso,country,lat,lon,precision
+us,United States,40.4346,-3.6868,street
+jp,Japan,40.4373,-3.6855,street
+de,Germany,40.4322,-3.6890,street
+it,Italy,40.4286,-3.6832,street
+fr,France,40.4222,-3.6870,street
+gb,United Kingdom,40.4777,-3.6925,street
+au,Australia,40.4777,-3.6925,street
+ca,Canada,40.4777,-3.6925,street
+ru,Russia,40.4408,-3.6835,street
+cn,China,40.4519,-3.6417,street
+in,India,40.4535,-3.6760,street
+br,Brazil,40.4296,-3.6925,street
+mx,Mexico,40.4155,-3.6978,street
+ar,Argentina,40.4290,-3.6905,street
+cl,Chile,40.4290,-3.6830,street
+co,Colombia,40.4340,-3.6935,street
+pe,Peru,40.4260,-3.6820,street
+ve,Venezuela,40.4465,-3.6905,area
+cu,Cuba,40.4575,-3.6770,area
+ec,Ecuador,40.4388,-3.6840,area
+pt,Portugal,40.4335,-3.6885,street
+nl,Netherlands,40.4470,-3.6850,area
+be,Belgium,40.4310,-3.6900,street
+ch,Switzerland,40.4310,-3.6840,street
+at,Austria,40.4385,-3.6905,street
+se,Sweden,40.4275,-3.6945,street
+no,Norway,40.4295,-3.6905,street
+dk,Denmark,40.4300,-3.6900,street
+fi,Finland,40.4270,-3.6890,street
+ie,Ireland,40.4335,-3.6895,street
+pl,Poland,40.4600,-3.6720,area
+cz,Czechia,40.4520,-3.6770,area
+sk,Slovakia,40.4350,-3.6870,area
+hu,Hungary,40.4380,-3.6650,area
+ro,Romania,40.4480,-3.6420,area
+bg,Bulgaria,40.4340,-3.6985,area
+gr,Greece,40.4328,-3.6850,area
+tr,Turkey,40.4310,-3.6930,area
+il,Israel,40.4405,-3.6840,area
+eg,Egypt,40.4260,-3.6830,area
+ma,Morocco,40.4455,-3.6850,area
+dz,Algeria,40.4375,-3.6835,area
+tn,Tunisia,40.4440,-3.6860,area
+sa,Saudi Arabia,40.4480,-3.6830,area
+ae,United Arab Emirates,40.4455,-3.6840,area
+qa,Qatar,40.4410,-3.6895,area
+kw,Kuwait,40.4380,-3.6870,area
+ir,Iran,40.4410,-3.6730,area
+iq,Iraq,40.4450,-3.6800,area
+pk,Pakistan,40.4470,-3.6755,area
+kr,South Korea,40.4620,-3.6880,area
+th,Thailand,40.4380,-3.6770,area
+id,Indonesia,40.4450,-3.6460,area
+ph,Philippines,40.4380,-3.6780,area
+vn,Vietnam,40.4370,-3.6760,area
+my,Malaysia,40.4330,-3.6910,area
+sg,Singapore,40.4300,-3.6810,area
+nz,New Zealand,40.4338,-3.6890,street
+za,South Africa,40.4330,-3.6805,area
+ng,Nigeria,40.4400,-3.6720,area
+ke,Kenya,40.4420,-3.6700,area
+ua,Ukraine,40.4560,-3.6830,area
+lu,Luxembourg,40.4300,-3.6810,street
+hr,Croatia,40.4290,-3.6800,area
+si,Slovenia,40.4270,-3.6850,area
+rs,Serbia,40.4410,-3.6850,area
+lt,Lithuania,40.4230,-3.6860,area
+lv,Latvia,40.4250,-3.6900,area
+ee,Estonia,40.4240,-3.6930,area
+is,Iceland,40.4250,-3.6870,area
+ge,Georgia,40.4200,-3.6900,area
+am,Armenia,40.4350,-3.6990,area
+az,Azerbaijan,40.4320,-3.6950,area
+kz,Kazakhstan,40.4420,-3.6890,area
+by,Belarus,40.4560,-3.6860,area
+cy,Cyprus,40.4300,-3.6960,area
+mt,Malta,40.4280,-3.6840,area
+al,Albania,40.4350,-3.6830,area
+mk,North Macedonia,40.4270,-3.6870,area
+ba,Bosnia and Herzegovina,40.4400,-3.6930,area
+md,Moldova,40.4590,-3.6800,area
+lb,Lebanon,40.4480,-3.6900,area
+jo,Jordan,40.4505,-3.6870,area
+sy,Syria,40.4580,-3.6730,area
+ly,Libya,40.4440,-3.6910,area
+sn,Senegal,40.4450,-3.6770,area
+ci,Cote d'Ivoire,40.4430,-3.6780,area
+gh,Ghana,40.4510,-3.6790,area
+cm,Cameroon,40.4540,-3.6830,area
+ao,Angola,40.4620,-3.6910,area
+et,Ethiopia,40.4590,-3.6860,area
+mr,Mauritania,40.4260,-3.6910,area
+gq,Equatorial Guinea,40.4410,-3.6760,area
+bo,Bolivia,40.4220,-3.6800,area
+py,Paraguay,40.4235,-3.6880,area
+uy,Uruguay,40.4300,-3.6990,area
+cr,Costa Rica,40.4320,-3.6800,area
+pa,Panama,40.4290,-3.6950,area
+gt,Guatemala,40.4640,-3.6740,area
+hn,Honduras,40.4370,-3.6800,area
+sv,El Salvador,40.4450,-3.6830,area
+ni,Nicaragua,40.4200,-3.6830,area
+do,Dominican Republic,40.4390,-3.6930,area
+bd,Bangladesh,40.4480,-3.6870,area
+lk,Sri Lanka,40.4340,-3.6780,area
+np,Nepal,40.4560,-3.6900,area
+af,Afghanistan,40.4620,-3.6810,area
+mn,Mongolia,40.4520,-3.6750,area
+kh,Cambodia,40.4650,-3.6890,area
+la,Laos,40.4400,-3.6870,area
+kp,North Korea,40.4510,-3.6640,area
+ps,Palestine,40.4410,-3.6800,area
